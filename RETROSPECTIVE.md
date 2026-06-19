@@ -7,3 +7,5 @@
 3. I was not aware that the NN models kept a global gradient, which is simply the aggregation of all the gradients present in the network.
 
 4. I also didn't know that glorot uniform, and Xavier are the same. I still don't know some things that I use in the project like the tape gradient tape which tensorflow provides.
+
+5. If the sample contains more samples belonging to one class like if its non unifrom value count on the output then you can class weights so that they impose more penalty on predicting a class wrong which is in minority
